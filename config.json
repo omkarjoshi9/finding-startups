@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "run": "pmr-20261224",
+  "cutoff": "2026-12-24T22:40:46+05:30",
+  "timezone": "Asia/Kolkata",
+  "region": "PMRDA including Pune and PCMC. District alone does not qualify.",
+  "presence": "Current first-party operating location or two independent local sources within 365 days, one direct",
+  "venture": "Scalable product, technology, process or service in any sector. Screen at 10 years, review older startups and separate scale-ups.",
+  "activity_days": 365,
+  "fresher": "Full-time, zero or 0–1 years. 2027 E&TC eligibility applies only to jobs.",
+  "weights": {"adoption": 40, "delivery": 35, "continuity": 25},
+  "pay_months": 12,
+  "access": "Public and already authorized only, respect terms and rate limits. No accounts, private data, outreach, applications or paid credits.",
+  "spend_inr": 0,
+  "pilot": {"requests_per_worker": 50, "minutes": 15, "leads_per_family": 20, "max_verified": 15}
+}
